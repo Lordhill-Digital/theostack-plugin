@@ -1,0 +1,23 @@
+{
+  "name": "theostack",
+  "version": "0.1.0",
+  "description": "Workflows for researching theology with the Theostack library: answering from sources, surveying contested questions, studying scripture, finding works.",
+  "author": {
+    "name": "Theostack",
+    "url": "https://theostack.com"
+  },
+  "homepage": "https://theostack.com/docs/mcp",
+  "repository": "https://github.com/Lordhill-Digital/theostack-plugin",
+  "license": "MIT",
+  "keywords": [
+    "theology",
+    "bible",
+    "research",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://theostack.com/docs/mcp",
+  "supportUrl": "https://theostack.com/contact",
+  "privacyPolicyUrl": "https://theostack.com/privacy",
+  "termsOfServiceUrl": "https://theostack.com/terms"
+}

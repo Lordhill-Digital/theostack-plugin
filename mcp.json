@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "theostack": {
+      "url": "https://api.theostack.com/mcp"
+    }
+  }
+}

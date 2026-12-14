@@ -1,0 +1,16 @@
+{
+  "name": "theostack",
+  "description": "The Theostack plugin: skills for theological research and the Theostack MCP server.",
+  "owner": {
+    "name": "Theostack",
+    "url": "https://theostack.com"
+  },
+  "plugins": [
+    {
+      "name": "theostack",
+      "source": "./",
+      "description": "Workflows for researching theology with the Theostack library: answering from sources, surveying contested questions, studying scripture, finding works.",
+      "version": "0.1.0"
+    }
+  ]
+}

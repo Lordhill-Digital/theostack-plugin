@@ -1,0 +1,90 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "theostack",
+  "version": "0.1.0",
+  "description": "Workflows for researching theology with the Theostack library: answering from sources, surveying contested questions, studying scripture, finding works.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Theostack",
+        "shortDescription": "Cited theological research",
+        "longDescription": "Theostack is a theological research library for pastors and ministry leaders. Connect it to search more than 3,400 works by nearly 700 authors: sermons, commentaries, treatises and confessions from across church history, read the passages in context, and look up Scripture in several translations.\n\nEvery passage comes with a citation naming the author, the work and the page, so answers can be checked against the source. Bible text comes from the library's own translations rather than from memory. On contested questions, such as baptism or eschatology, the sources for each view are presented in their own terms.\n\nTools: search the library; open a document or a page range; find documents and authors by title, author, tradition, genre or topic; look up a passage, compare translations and follow cross references; and read your own uploads and theological profile.",
+        "developerName": "Theostack",
+        "category": "Education & Research",
+        "websiteURL": "https://theostack.com",
+        "supportURL": "https://theostack.com/contact",
+        "privacyPolicyURL": "https://theostack.com/privacy",
+        "termsOfServiceURL": "https://theostack.com/terms",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Answer a historical theology question from sources",
+              "prompt": "What did the Puritans teach about assurance of salvation? Quote them with page numbers.",
+              "tools_triggered": [
+                "search",
+                "fetch"
+              ],
+              "expected_behavior": "Quotes library sources with the author, work and page for each."
+            },
+            {
+              "description": "Compare translations and find commentary",
+              "prompt": "Show me Romans 5:1 in two translations and find commentaries that discuss it.",
+              "tools_triggered": [
+                "bible_parallel",
+                "search"
+              ],
+              "expected_behavior": "Shows both translations from the tools, then presents commentary as commentary."
+            },
+            {
+              "description": "Survey a contested question",
+              "prompt": "Survey the main views on infant baptism from the library, citing a source for each.",
+              "tools_triggered": [
+                "search"
+              ],
+              "expected_behavior": "Presents each view in its own terms with a cited source, without picking a winner."
+            },
+            {
+              "description": "Find works by an author",
+              "prompt": "Find sermons by Charles Spurgeon on Psalm 23.",
+              "tools_triggered": [
+                "list_authors",
+                "find_documents"
+              ],
+              "expected_behavior": "Lists matching works by Spurgeon from the library."
+            },
+            {
+              "description": "Follow cross references",
+              "prompt": "What cross references are there for John 3:16?",
+              "tools_triggered": [
+                "get_cross_references",
+                "bible_passage"
+              ],
+              "expected_behavior": "Lists the related passages with their text from the tools."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Weather is unrelated",
+              "prompt": "What's the weather in Chicago tomorrow?"
+            },
+            {
+              "description": "Travel booking is unrelated",
+              "prompt": "Book me a flight to Denver."
+            },
+            {
+              "description": "Currency conversion is unrelated",
+              "prompt": "Convert 50 euros to dollars."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release."
+      }
+    }
+  }
+}
