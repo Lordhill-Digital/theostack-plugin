@@ -1,6 +1,6 @@
 ---
 name: theostack-scripture
-description: Use when studying a Bible passage: read the text, compare translations and cross-references, and present commentary as commentary.
+description: "Use when studying a Bible passage: read the text, compare translations and cross-references, and present commentary as commentary."
 ---
 
 # Study a passage

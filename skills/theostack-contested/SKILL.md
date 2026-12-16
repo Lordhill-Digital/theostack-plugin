@@ -1,6 +1,6 @@
 ---
 name: theostack-contested
-description: Use when a question is disputed among Christian traditions: search each view in its own terms and present them without a verdict.
+description: "Use when a question is disputed among Christian traditions: search each view in its own terms and present them without a verdict."
 ---
 
 # Survey a contested question

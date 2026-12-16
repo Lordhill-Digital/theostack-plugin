@@ -1,6 +1,6 @@
 ---
 name: theostack-answer
-description: Use when answering a theological question from the Theostack library: search first, read the passages, shape the answer for the reader, cite each source.
+description: "Use when answering a theological question from the Theostack library: search first, read the passages, shape the answer for the reader, cite each source."
 ---
 
 # Answer from the Theostack library

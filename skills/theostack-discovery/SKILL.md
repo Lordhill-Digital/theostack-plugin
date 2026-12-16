@@ -1,6 +1,6 @@
 ---
 name: theostack-discovery
-description: Use when looking for authors, works or collections in the Theostack library rather than a passage.
+description: "Use when looking for authors, works or collections in the Theostack library rather than a passage."
 ---
 
 # Find authors, works and collections
