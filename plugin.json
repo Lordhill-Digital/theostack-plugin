@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "theostack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Workflows for researching theology with the Theostack library: answering from sources, surveying contested questions, studying scripture, finding works.",
   "author": {
     "name": "Theostack",
