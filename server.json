@@ -3,7 +3,7 @@
   "name": "com.theostack/mcp",
   "title": "Theostack",
   "description": "Search a curated theological library and read the Bible, with citations.",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "websiteUrl": "https://theostack.com",
   "remotes": [
     {

@@ -25,7 +25,7 @@ The skills call the server's tools by name. A tool or argument they use is never
 
 The plugin contains no code. When Claude or another assistant uses a Theostack tool, it sends that tool's inputs, such as your search words or a Bible reference, to `api.theostack.com`, along with your Theostack sign-in. It may also send a short note on why the tool was called.
 
-The tools only read. With your sign-in, they can read your own Theostack uploads and theological profile.
+The tools only read, with one exception: when no tool fits, the assistant can send a short note saying what it needed, which we keep only if you allow usage analytics. With your sign-in, the tools can read your own Theostack uploads and theological profile.
 
 We record which tools are used, whether each call worked and how long it took. You can turn this off for your account, on theostack.com or in the mobile app. Our privacy policy says how, and how long we keep data: https://theostack.com/privacy
 
